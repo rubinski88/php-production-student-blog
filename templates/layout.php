@@ -3,7 +3,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= e($title) ?></title>
-<nav><a href="/">Блог</a>
+<nav><a href="/">Блог</a> <a href="/contacts">Контакты</a>
 <?php if (isset($_SESSION['user'])): ?>
     <span><?= e($_SESSION['user']['nickname']) ?></span>
     <form method="post" action="/logout">
