@@ -1,0 +1,5 @@
+/src/settings.php
+/.env*
+/vendor/
+/logs/
+/data/
