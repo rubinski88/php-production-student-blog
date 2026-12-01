@@ -1,6 +1,7 @@
 <?php
 declare(strict_types=1);
 
+use Blog\Controllers\ContactsController;
 use Blog\Models\ArticleRepository;
 use Blog\Services\Auth;
 use Blog\Services\MySqlConnection;
@@ -49,6 +50,8 @@ try {
             $template = $templates . '/login.php';
             $error = 'Не удалось войти с этими данными';
         }
+    } elseif ($method === 'GET' && $path === '/contacts') {
+        ['title' => $title, 'template' => $template] = (new ContactsController())->show($templates);
     } elseif ($method === 'GET' && $path === '/login') {
         $title = 'Вход';
         $template = $templates . '/login.php';
